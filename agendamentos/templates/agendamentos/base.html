@@ -1,0 +1,4 @@
+{% load static %}<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{% block title %}Consulta Fácil{% endblock %}</title><link rel="stylesheet" href="{% static 'consulta.css' %}"></head>
+<body><header class="topbar"><a class="brand" href="{% url 'lista_agendamentos' %}"><span class="brand-mark">+</span> consulta<span>fácil</span></a><nav><a class="nav-active" href="{% url 'lista_agendamentos' %}">Meus agendamentos</a><a href="{% url 'novo_agendamento' %}">Agendar consulta</a></nav><div class="profile"><span class="avatar">MC</span><span>Olá, Marina</span><span class="chevron">⌄</span></div></header>
+<main>{% if messages %}{% for message in messages %}<div class="notice">✓ {{ message }}</div>{% endfor %}{% endif %}{% block content %}{% endblock %}</main><footer>Consulta Fácil <span>•</span> Cuidar da saúde ficou mais simples.</footer></body></html>
