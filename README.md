@@ -44,4 +44,4 @@ Agendamento.objects.create(paciente="Marina Costa", especialidade="Dermatologia"
 - `agendamentos/templates/`: telas HTML.
 - `static/consulta.css`: estilos responsivos.
 
-Identificação do integrante: **Ericha Barbosa** (ajuste caso a entrega seja de outro membro da equipe).
+Identificação do integrante: **Ericha Barbosa** 
