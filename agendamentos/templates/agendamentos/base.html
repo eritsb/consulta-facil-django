@@ -1,4 +1,21 @@
 {% load static %}<!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{% block title %}Consulta Fácil{% endblock %}</title><link rel="stylesheet" href="{% static 'consulta.css' %}"></head>
-<body><header class="topbar"><a class="brand" href="{% url 'lista_agendamentos' %}"><span class="brand-mark">+</span> consulta<span>fácil</span></a><nav><a class="nav-active" href="{% url 'lista_agendamentos' %}">Meus agendamentos</a><a href="{% url 'novo_agendamento' %}">Agendar consulta</a></nav><div class="profile"><span class="avatar">MC</span><span>Olá, Marina</span><span class="chevron">⌄</span></div></header>
-<main>{% if messages %}{% for message in messages %}<div class="notice">✓ {{ message }}</div>{% endfor %}{% endif %}{% block content %}{% endblock %}</main><footer>Consulta Fácil <span>•</span> Cuidar da saúde ficou mais simples.</footer></body></html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{% block title %}Meus agendamentos | Consulta Fácil{% endblock %}</title><link rel="stylesheet" href="{% static 'consulta.css' %}"></head>
+<body>
+  <div class="tela">
+    <header class="cabecalho">
+      <div class="linha">
+        <a class="marca" href="{% url 'lista_agendamentos' %}"><span class="marca-texto">consulta<span class="marca-destaque">fácil</span></span></a>
+        <nav>
+          <a class="nav-link ativo" href="{% url 'lista_agendamentos' %}">Meus agendamentos</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="conteudo">
+      {% if messages %}{% for message in messages %}<div class="notice toast sucesso">{{ message }}</div>{% endfor %}{% endif %}
+      {% block content %}{% endblock %}
+    </main>
+
+    <footer class="rodape">Consulta Fácil <span class="separador">•</span> <span class="texto-suave">Cuidar da saúde ficou mais simples.</span></footer>
+  </div>
+</body></html>
