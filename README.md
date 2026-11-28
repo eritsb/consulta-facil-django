@@ -348,22 +348,3 @@ Permite cadastrar um novo agendamento no banco via formulário HTML. Após salva
 ## 10. Autenticação e autorização
 
 Esta entrega foca na tela pública de visualização de agendamentos. O Django Admin (`/admin/`) está disponível para gerenciamento dos registros cadastrados no banco, podendo ser acessado após criação de um superusuário (`createsuperuser`).
-
----
-
-## 11. Como entregar (critérios da atividade)
-
-Para a entrega individual, utilize as seguintes informações:
-
-1. **Identificação da tela:** Meus agendamentos — listagem de consultas do paciente com filtros por período.
-2. **Descrição da implementação:** Conforme a seção 5.2 deste documento (model, view, template, banco SQLite).
-3. **Capturas de tela:** Seção 6 deste documento (4 imagens em `screenshots/`).
-4. **Como rodar localmente:** Seção 4.2 deste documento.
-
----
-
-## 12. Repositório
-
-**URL:** `https://github.com/eritsb/consulta-facil-django`  
-**Branch:** `main`  
-**Último commit:** documentação completa com prints da tela Meus agendamentos
